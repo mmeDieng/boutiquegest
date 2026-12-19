@@ -1,6 +1,6 @@
 # BoutiqueGest
 
-Version B de la description.
+Application de gestion de stock et de ventes pour une boutique.
 
 Projet informatique de gestion des stocks et des ventes.
 
